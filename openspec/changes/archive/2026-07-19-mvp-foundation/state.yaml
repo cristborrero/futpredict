@@ -1,0 +1,13 @@
+change: mvp-foundation
+status: verified
+phases_complete:
+  - explore
+  - propose
+  - spec
+  - design
+  - tasks
+  - apply
+  - verify
+next_phase: archive
+verdict: PASS_WITH_WARNINGS
+last_updated: "2026-07-19"
